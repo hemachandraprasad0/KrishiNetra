@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- Java 21+ (build was verified with JDK 27 target configured as Java 21)
+- Java 21+ 
 - Maven 3.9+
 - MySQL 8.0+ running on port `3306`
 - Python 3.11+ with the existing `ai-server/.venv`
