@@ -1,4 +1,11 @@
 # KrishiNetra
+Problem Statement
+
+Farmers often struggle to identify crop leaf diseases early, and useful guidance, weather information, and crop health records are scattered across different sources.
+
+Solution
+
+KrishiNetra is a simple web platform that helps farmers upload leaf images for AI-assisted disease screening, get practical bilingual (English/Kannada) recommendations, track detection history, and view local weather and risk insights in one place.
 
 ## Prerequisites
 
