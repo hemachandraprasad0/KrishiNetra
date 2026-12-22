@@ -53,7 +53,7 @@ Backend runs on `http://localhost:8080`.
 
 ---
 
-## 5. AI service setup (existing server reused)
+## 5. AI service setup
 
 Start the existing FastAPI server with its virtual environment:
 
