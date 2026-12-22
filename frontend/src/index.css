@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --forest: #2f4f3f;
+  --sage: #b5c2a3;
+  --offwhite: #fafaf7;
+  --charcoal: #1f2a24;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'DM Sans', 'Noto Sans Kannada', system-ui, sans-serif;
+  background: #fafaf7;
+  color: #1f2a24;
+}
+
+.font-kannada {
+  font-family: 'Noto Sans Kannada', 'DM Sans', system-ui, sans-serif;
+}
+
+html[lang="kn"] body {
+  font-family: 'Noto Sans Kannada', 'DM Sans', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+.glass {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+}
+
+.leaf-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(47,79,63,0.06) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+@keyframes floatUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-float-up { animation: floatUp 0.6s ease-out both; }
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #c3d7cd; border-radius: 4px; }
+::-webkit-scrollbar-track { background: #f2f7f4; }

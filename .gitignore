@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+uploads/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.venv/
+venv/
+ai-server/.venv/
+
